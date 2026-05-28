@@ -1,0 +1,78 @@
+.header {
+  background-color: #fc6d26;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.title {
+  color: white;
+  font-family: ;
+}
+
+.nut-gio-hang {
+  background-color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  border: 1px solid #ccc;
+}
+
+.danh-sach-san-pham {
+  background-color: #f0f0f0;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 16px;
+}
+
+.the-san-pham {
+  background-color: white;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.anh-san-pham {
+  width: 100%;
+  object-fit: cover;
+}
+
+.thong-tin-san-pham {
+  padding: 10px;
+}
+
+.gia {
+  color: #fa5502;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.ten-san-pham {
+  color: gray;
+}
+
+.them-vao-gio {
+  background-color: #fc6d26;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.an {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
